@@ -5,26 +5,34 @@ Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
 The pinned dependencies used a local copy of the Mathlib cache.
 The package sources were compiled by Lake. These are its axiom checks.
 
-info: Smyth.lean:5:0: 'Smyth.smyth_question_2_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:6:0: 'Smyth.all_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:7:0: 'Smyth.witness_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:8:0: 'Smyth.tri_measure_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:9:0: 'Smyth.line_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:10:0: 'Smyth.rows_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:11:0: 'Smyth.standard_rows' depends on axioms: [propext, Quot.sound]
-info: Smyth.lean:13:0: 'Smyth.Many.ranks_zero_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:14:0: 'Smyth.Many.normalRow_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:15:0: 'Smyth.Many.primitive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:16:0: 'Smyth.Many.rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:17:0: 'Smyth.Many.read_all' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:18:0: 'Smyth.Many.row_value' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:19:0: 'Smyth.Many.product_width' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:20:0: 'Smyth.Many.torus_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:6:0: 'Smyth.smyth_question_2_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:7:0: 'Smyth.all_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:8:0: 'Smyth.witness_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:9:0: 'Smyth.tri_measure_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:10:0: 'Smyth.line_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:11:0: 'Smyth.rows_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:12:0: 'Smyth.standard_rows' depends on axioms: [propext, Quot.sound]
+info: Smyth.lean:14:0: 'Smyth.Many.ranks_zero_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:15:0: 'Smyth.Many.normalRow_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:16:0: 'Smyth.Many.primitive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:17:0: 'Smyth.Many.rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:18:0: 'Smyth.Many.read_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:19:0: 'Smyth.Many.row_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:20:0: 'Smyth.Many.product_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:21:0: 'Smyth.Many.torus_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:24:0: 'Smyth.Many.all_two_coordinate_images' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:25:0: 'Smyth.Many.all_binary_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:26:0: 'Smyth.Many.all_disjoint_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:27:0: 'Smyth.Many.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:28:0: 'Smyth.Many.hermite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:29:0: 'Smyth.Many.fullRowRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:30:0: 'Smyth.Many.example_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:31:0: 'Smyth.Many.output_product' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 Direct replay using Verify.lean with the targets listed in README.md
 
-Imported Smyth, 15 targets
-Reachable declarations 54877, including 254 in Smyth
+Imported Smyth, 23 targets
+Reachable declarations 55885, including 384 in Smyth
 Reachable axioms [Quot.sound, Classical.choice, propext]
 PASS Smyth.smyth_question_2_of_two
 PASS Smyth.all_forms
@@ -41,27 +49,45 @@ PASS Smyth.Many.read_all
 PASS Smyth.Many.row_value
 PASS Smyth.Many.product_width
 PASS Smyth.Many.torus_ne
+PASS Smyth.Many.all_two_coordinate_images
+PASS Smyth.Many.all_binary_relations
+PASS Smyth.Many.all_disjoint_forms
+PASS Smyth.Many.saturated
+PASS Smyth.Many.hermite
+PASS Smyth.Many.fullRowRank
+PASS Smyth.Many.example_collision
+PASS Smyth.Many.output_product
 All selected proofs replayed in the fresh Lean kernel.
 
 SHA-256 digests of Lean sources
 
 efb619554d173d0b1f6e404edc4d615a19705835d93d4b41f85856bc1d7a2316  Smyth/Arbitrary.lean
+1fdb67429c771bb47f0a016393b22f9c891e02362c9269e75afd00c810d45005  Smyth/Binary.lean
 b4631cf9cdf390d879f2f540159e3c36aa07e350301959a9358567c092b70ec1  Smyth/Canonical.lean
+249200607c03db45283d03b49ee3fad7779b8d92ed3a60e1394d69e59cae45bc  Smyth/Disjoint.lean
 d7ffc95ac84396487cb0c6e7911bf931e3cfa453c7b05f415cc7e1308c9c6609  Smyth/Encode.lean
+9bfb75165ffb1da4a67d4d441620346ad9740b46c7f6023ec17c15ed9869b57d  Smyth/Equation.lean
 e96e8d1f309aa9fcb40aec886d9ea1910d6ad2d46bc5d43701659bdbe3441d81  Smyth/Marker.lean
+b9150749c70a986ef22de407fb454ef51231f57d3abc8c858a6f11c10c1ed54f  Smyth/MatrixIntegral.lean
+2edad037bb7d544d87c40feb7ececeabe8bfcca0b807576bbbc9b32caa0bb1cc  Smyth/MatrixResult.lean
 e228f04f322a2bd81737f649955ba82196312b1fcf5735d65063f2ba2c39597c  Smyth/Means.lean
 e16ebe8aca1669695d9ff97f11035f77aab2cd150db81ea6d41f54daff9c01c9  Smyth/Pair.lean
+98e71022773a6b1cb6cbc4d63a86e932c45bec4673c1576640ea91c5325d1c54  Smyth/PairMean.lean
+80ac6bb41aec96cc6c151117183ecd4c53ac3d8d68150281d8ec2a21d9b4f797  Smyth/Plane.lean
 a402454b9fdef8e70040afd027bce983371df18d2e613dc79269f9828feaac90  Smyth/Rate.lean
 9b035b494c3881bc07a3cacbd793ed5de0f08ef2c81e98aad8bb5d9be812c45f  Smyth/Recover.lean
 01f9cee4e55941d48dcf59662884af36c79e5c3d01b4fde63efeb42e9079bf35  Smyth/RootUnits.lean
 5878bef13deefdd46d4727573ffb4a6d849b7f60a8cee1ca17e186c87349e4b7  Smyth/Rows.lean
+c06fc04e60d91694b63bbcd2c9283e7edc985cc7760529ba43044be9a6d85266  Smyth/Saturation.lean
 472369c5c2fea22a85ca2f7e5e240842234a9d0df5471f1f27ba8f31a2d4c2ae  Smyth/Separate.lean
+02154d7d26d0fd1b6391612bae2b1b3023609c05fbd5ae0b41456cc9ec7e90af  Smyth/Shapes.lean
 2388c2109e6a4470e2dbd168455818e49585cbba14f3c279c6d5638ded847514  Smyth/Slopes.lean
 aa5da7e3b063eebbcc4c1a76e6b3dee8be40824c64f11dffe0ce59ee915ce2f2  Smyth/Support.lean
+f5a8ead2db6df55c90b724298d9290205bf558192345ef875a85015aae1ea27f  Smyth/Torus.lean
 06aad478d04eff553a96d0e69d56ff0f28d1fdd9547cab41b1dcfd59313cb0c9  Smyth/Trinomial.lean
 8fce967489a491a230509da9f622f4fafc5588b267fd718150f41053966d8c2f  Smyth/Two.lean
 97cc261127686a336bc7f7fa25ea795e7a0ae958a8a5e72ecce5b8a872b7bdc8  Smyth/Units.lean
 c654893ec3f5d04ca30e63e975fa856a7e43c1805ca15eec37e0310c2dd24133  Smyth/Weights.lean
 a10b58d2eeb86fecfaddc79fce261791baa3cc30c0f17186d858f09adc7a0ed5  Smyth/Winding.lean
-9205df34e96fd7a228d2f93dc7f9f41817599244dbb71566eb6bf2a73e7ab901  Smyth.lean
+85fea1cc3c5578c54acbb576d9f3c4ae44c83984287b909dcf882a7470c05095  Smyth.lean
 80dd49531ad59015e938ca5fc823322454920ca5b10adfac170781557ade759a  Verify.lean

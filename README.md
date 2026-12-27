@@ -12,6 +12,8 @@ has a two-dimensional exponent polytope. The logarithmic Mahler measures of **al
 
 **Arbitrary dimension.** A second construction settles the rank-zero and rank-one part for every $k$. One full-dimensional integer polynomial separates the empty specialization and all primitive, positively oriented integer rows. See [the construction and proof](PRIMITIVE-ROWS.md) and [the Lean theorem](Smyth/Canonical.lean).
 
+**Arbitrary matrices.** For the second polynomial, equality of two measures is equivalent to agreement of all integer relations between pairs of columns. This proves injectivity on saturated forms with disjoint row supports in every rank. An explicit collision shows the limit of this construction. See [the exact criterion](PAIR-RELATIONS.md), [the Lean statement](Smyth/Equation.lean) and [the injectivity theorem](Smyth/Disjoint.lean).
+
 Smyth asks for all ranks for every $k\ge2$. The full question for $k\ge3$ remains open in this work. No priority claim is made.
 
 ## Why the direction is recoverable
@@ -42,9 +44,9 @@ Lean 4.33.1 and the Mathlib revision [0df444a360ea](https://github.com/leanprove
 ```sh
 lake exe cache get
 lake build Smyth
-lake env lean --run Verify.lean Smyth Smyth.smyth_question_2_of_two Smyth.all_forms Smyth.witness_dimension Smyth.tri_measure_unit Smyth.line_rate Smyth.rows_standard Smyth.standard_rows Smyth.Many.ranks_zero_one Smyth.Many.normalRow_iff Smyth.Many.primitive_iff Smyth.Many.rank_one Smyth.Many.read_all Smyth.Many.row_value Smyth.Many.product_width Smyth.Many.torus_ne
+lake env lean --run Verify.lean Smyth Smyth.smyth_question_2_of_two Smyth.all_forms Smyth.witness_dimension Smyth.tri_measure_unit Smyth.line_rate Smyth.rows_standard Smyth.standard_rows Smyth.Many.ranks_zero_one Smyth.Many.normalRow_iff Smyth.Many.primitive_iff Smyth.Many.rank_one Smyth.Many.read_all Smyth.Many.row_value Smyth.Many.product_width Smyth.Many.torus_ne Smyth.Many.all_two_coordinate_images Smyth.Many.all_binary_relations Smyth.Many.all_disjoint_forms Smyth.Many.saturated Smyth.Many.hermite Smyth.Many.fullRowRank Smyth.Many.example_collision Smyth.Many.output_product
 ```
 
-The last command runs a standalone [checker](Verify.lean). It reads the proof dependencies, refuses any unexpected axiom, partial declaration or unsafe declaration, and replays the selected constants using Lean's kernel in a fresh environment. It also compares the types and proof terms of the fifteen targets. See [verification output](verification.txt). The three permitted logical axioms are `propext`, `Classical.choice` and `Quot.sound`.
+The last command runs a standalone [checker](Verify.lean). It reads the proof dependencies, refuses any unexpected axiom, partial declaration or unsafe declaration, and replays the selected constants using Lean's kernel in a fresh environment. It also compares the types and proof terms of the twenty-three targets. See [verification output](verification.txt). The three permitted logical axioms are `propext`, `Classical.choice` and `Quot.sound`.
 
 The proof uses Lean and Mathlib only. This is an AI-assisted research artifact developed with OpenAI Codex. Kernel checking establishes the displayed Lean theorems. The identification of these statements with the question in Smyth's paper can be checked against the definitions and the proof note.
