@@ -1,0 +1,50 @@
+Local verification of the two-variable theorem
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+
+The pinned dependencies used a local copy of the Mathlib cache.
+The package sources were compiled by Lake. The lines below reproduce its declaration checks.
+
+info: Smyth.lean:3:0: Smyth.smyth_question_2_of_two :
+  ∃ P,
+    Smyth.FullDimension P ∧
+      (∀ (x y : ℂ), ‖x‖ = 1 → ‖y‖ = 1 → Smyth.evaluate P x y ≠ 0) ∧
+        Set.InjOn (fun A => Smyth.logIntegral A (Smyth.evaluate P)) {A | Smyth.Standard A}
+info: Smyth.lean:4:0: 'Smyth.smyth_question_2_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:5:0: 'Smyth.all_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:6:0: 'Smyth.witness_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:7:0: 'Smyth.tri_measure_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:8:0: 'Smyth.line_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:9:0: 'Smyth.rows_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:10:0: 'Smyth.standard_rows' depends on axioms: [propext, Quot.sound]
+Build completed successfully (3167 jobs).
+
+Direct replay using Verify.lean with the targets listed in README.md
+
+Imported Smyth, 7 targets
+Reachable declarations 54668, including 166 in Smyth
+Reachable axioms [Quot.sound, Classical.choice, propext]
+PASS Smyth.smyth_question_2_of_two
+PASS Smyth.all_forms
+PASS Smyth.witness_dimension
+PASS Smyth.tri_measure_unit
+PASS Smyth.line_rate
+PASS Smyth.rows_standard
+PASS Smyth.standard_rows
+All selected proofs replayed in the fresh Lean kernel.
+
+SHA-256 digests of Lean sources
+
+e228f04f322a2bd81737f649955ba82196312b1fcf5735d65063f2ba2c39597c  Smyth/Means.lean
+e16ebe8aca1669695d9ff97f11035f77aab2cd150db81ea6d41f54daff9c01c9  Smyth/Pair.lean
+a402454b9fdef8e70040afd027bce983371df18d2e613dc79269f9828feaac90  Smyth/Rate.lean
+01f9cee4e55941d48dcf59662884af36c79e5c3d01b4fde63efeb42e9079bf35  Smyth/RootUnits.lean
+5878bef13deefdd46d4727573ffb4a6d849b7f60a8cee1ca17e186c87349e4b7  Smyth/Rows.lean
+472369c5c2fea22a85ca2f7e5e240842234a9d0df5471f1f27ba8f31a2d4c2ae  Smyth/Separate.lean
+2388c2109e6a4470e2dbd168455818e49585cbba14f3c279c6d5638ded847514  Smyth/Slopes.lean
+06aad478d04eff553a96d0e69d56ff0f28d1fdd9547cab41b1dcfd59313cb0c9  Smyth/Trinomial.lean
+8fce967489a491a230509da9f622f4fafc5588b267fd718150f41053966d8c2f  Smyth/Two.lean
+97cc261127686a336bc7f7fa25ea795e7a0ae958a8a5e72ecce5b8a872b7bdc8  Smyth/Units.lean
+a10b58d2eeb86fecfaddc79fce261791baa3cc30c0f17186d858f09adc7a0ed5  Smyth/Winding.lean
+df26403360e1ccdc3f3e6408a9e176e2cc96f9f41c44bf5a504d6ca0abc50820  Smyth.lean
+80dd49531ad59015e938ca5fc823322454920ca5b10adfac170781557ade759a  Verify.lean
