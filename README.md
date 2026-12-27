@@ -1,4 +1,4 @@
-# Distinct Mahler measures under monomial specialization in two variables
+# Distinct Mahler measures under monomial specialization
 
 This repository proves the **two-variable case of Question 2 in §9** of Chris Smyth, [*Closed sets of Mahler measures*](https://doi.org/10.1090/proc/13951) ([accepted manuscript, p. 12](https://webhomes.maths.ed.ac.uk/~chris/papers/Smyth_accepted230118.pdf#page=12), [arXiv](https://arxiv.org/abs/1606.04338)).
 
@@ -10,7 +10,9 @@ $$
 
 has a two-dimensional exponent polytope. The logarithmic Mahler measures of **all** its specializations by full-row-rank saturated Hermite normal forms with two columns are pairwise distinct. This includes the empty matrix, both axes, every primitive direction with either relative sign, and the identity. There is no bound on the exponents.
 
-Smyth asks for every number of variables $k\ge2$. The theorem here settles $k=2$. The higher-dimensional question remains outside this theorem. No priority claim is made.
+**Arbitrary dimension.** A second construction settles the rank-zero and rank-one part for every $k$. One full-dimensional integer polynomial separates the empty specialization and all primitive, positively oriented integer rows. See [the construction and proof](PRIMITIVE-ROWS.md) and [the Lean theorem](Smyth/Canonical.lean).
+
+Smyth asks for all ranks for every $k\ge2$. The full question for $k\ge3$ remains open in this work. No priority claim is made.
 
 ## Why the direction is recoverable
 
@@ -26,7 +28,7 @@ The integer part distinguishes the two signs. The fractional part determines the
 
 ## Formal result
 
-The main declaration is [`Smyth.smyth_question_2_of_two`](Smyth/Two.lean). It constructs a polynomial in `MvPolynomial (Fin 2) ℤ`, proves full dimension and nonvanishing on the unit torus, and proves injectivity for the actual logarithmic integrals.
+The main two-variable declaration is [`Smyth.smyth_question_2_of_two`](Smyth/Two.lean). It constructs a polynomial in `MvPolynomial (Fin 2) ℤ`, proves full dimension and nonvanishing on the unit torus, and proves injectivity for the actual logarithmic integrals.
 
 * [`Rows.lean`](Smyth/Rows.lean) defines the matrices and iterated normalized integrals. It proves both directions of the classification of forms. The matrix condition uses [Smyth's Proposition 15](https://arxiv.org/pdf/1606.04338#page=7).
 * [`Pair.lean`](Smyth/Pair.lean) and [`Separate.lean`](Smyth/Separate.lean) evaluate the boundary cases and prove the separation.
@@ -40,9 +42,9 @@ Lean 4.33.1 and the Mathlib revision [0df444a360ea](https://github.com/leanprove
 ```sh
 lake exe cache get
 lake build Smyth
-lake env lean --run Verify.lean Smyth Smyth.smyth_question_2_of_two Smyth.all_forms Smyth.witness_dimension Smyth.tri_measure_unit Smyth.line_rate Smyth.rows_standard Smyth.standard_rows
+lake env lean --run Verify.lean Smyth Smyth.smyth_question_2_of_two Smyth.all_forms Smyth.witness_dimension Smyth.tri_measure_unit Smyth.line_rate Smyth.rows_standard Smyth.standard_rows Smyth.Many.ranks_zero_one Smyth.Many.normalRow_iff Smyth.Many.primitive_iff Smyth.Many.rank_one Smyth.Many.read_all Smyth.Many.row_value Smyth.Many.product_width Smyth.Many.torus_ne
 ```
 
-The last command runs a standalone [checker](Verify.lean). It reads the proof dependencies, refuses any unexpected axiom, partial declaration or unsafe declaration, and replays the selected constants using Lean's kernel in a fresh environment. It also compares the types and proof terms of the seven targets. See [verification output](verification.txt). The three permitted logical axioms are `propext`, `Classical.choice` and `Quot.sound`.
+The last command runs a standalone [checker](Verify.lean). It reads the proof dependencies, refuses any unexpected axiom, partial declaration or unsafe declaration, and replays the selected constants using Lean's kernel in a fresh environment. It also compares the types and proof terms of the fifteen targets. See [verification output](verification.txt). The three permitted logical axioms are `propext`, `Classical.choice` and `Quot.sound`.
 
 The proof uses Lean and Mathlib only. This is an AI-assisted research artifact developed with OpenAI Codex. Kernel checking establishes the displayed Lean theorems. The identification of these statements with the question in Smyth's paper can be checked against the definitions and the proof note.
