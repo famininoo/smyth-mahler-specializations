@@ -1,4 +1,6 @@
-import Smyth.Spectral.Ranks
+import Smyth.Limits.Question
+import Smyth.Quantitative.Result
+import Smyth.Weighted.Uniform
 import Smyth.Two
 import Smyth.Canonical
 import Smyth.Saturation
@@ -45,6 +47,35 @@ import Smyth.Saturation
 #check Smyth.Many.auxiliary_exists
 #check Smyth.Many.Local.measure_unit
 #check Smyth.Many.auxiliary_full
+#check Smyth.Spec.quantitative
+#check Smyth.Spec.bounded_ratio
+#check Smyth.Spec.separation_bounds
+#check Smyth.Spec.shared_card
+#check Smyth.Spec.principal_full
+#check Smyth.Spec.Family.bounded_shapes
+#check Smyth.Spec.Family.all_spans
+#check Smyth.Spec.Family.weighted
+#check Smyth.Spec.Family.coordinate_sections
+#check Smyth.Spec.Family.allow_span
+#check Smyth.Spec.Family.no_terms
+#check Smyth.Spec.Family.gap
+#check Smyth.Spec.scaled_bound
+#check Smyth.Spec.Family.shape_shared
+#check Smyth.Spec.Family.joint_span
+#check Smyth.Limits.small
+#check Smyth.Limits.Cut.log_integrable
+#check Smyth.Limits.two_matrix
+#check Smyth.Limits.uniform_length
+#check Smyth.Limits.lawton
+#check Smyth.Limits.genuine_closed
+#check Smyth.Limits.genuine_upper
+#check Smyth.Limits.genuine_height
+#check Smyth.Limits.true_iff
+#check Smyth.Limits.sharp
+#check Smyth.Limits.three_pointwise
+#check Smyth.Limits.true_limits
+#check Smyth.Limits.exact_height
+#check Smyth.Limits.values_well_ordered
 #print axioms Smyth.Spec.three
 #print axioms Smyth.Spec.smyth_question_2_of_three
 #print axioms Smyth.Spec.universal
@@ -59,3 +90,32 @@ import Smyth.Saturation
 #print axioms Smyth.Many.auxiliary_exists
 #print axioms Smyth.Many.Local.measure_unit
 #print axioms Smyth.Many.auxiliary_full
+#print axioms Smyth.Spec.quantitative
+#print axioms Smyth.Spec.bounded_ratio
+#print axioms Smyth.Spec.separation_bounds
+#print axioms Smyth.Spec.shared_card
+#print axioms Smyth.Spec.principal_full
+#print axioms Smyth.Spec.Family.bounded_shapes
+#print axioms Smyth.Spec.Family.all_spans
+#print axioms Smyth.Spec.Family.weighted
+#print axioms Smyth.Spec.Family.coordinate_sections
+#print axioms Smyth.Spec.Family.allow_span
+#print axioms Smyth.Spec.Family.no_terms
+#print axioms Smyth.Spec.Family.gap
+#print axioms Smyth.Spec.scaled_bound
+#print axioms Smyth.Spec.Family.shape_shared
+#print axioms Smyth.Spec.Family.joint_span
+#print axioms Smyth.Limits.small
+#print axioms Smyth.Limits.Cut.log_integrable
+#print axioms Smyth.Limits.two_matrix
+#print axioms Smyth.Limits.uniform_length
+#print axioms Smyth.Limits.lawton
+#print axioms Smyth.Limits.genuine_closed
+#print axioms Smyth.Limits.genuine_upper
+#print axioms Smyth.Limits.genuine_height
+#print axioms Smyth.Limits.true_iff
+#print axioms Smyth.Limits.sharp
+#print axioms Smyth.Limits.three_pointwise
+#print axioms Smyth.Limits.true_limits
+#print axioms Smyth.Limits.exact_height
+#print axioms Smyth.Limits.values_well_ordered

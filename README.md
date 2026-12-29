@@ -12,6 +12,22 @@ This repository proves the **two- and three-variable cases of Question 2 in §9*
 
 The proof uses a logarithmic Fourier expansion, a finite set of integer scales with separated ratios, and a Vandermonde matrix. [An auxiliary factor](Smyth/Local/Auxiliary.lean) preserves the one-row test even after multiplication by an arbitrary integer polynomial that never vanishes on the torus.
 
+**Further results for Question 2.** With a polynomial chosen for each fixed bound $R$, there is [exponential separation](QUANTITATIVE.md) whenever the shortest distinguishing relation is at most $R$ times the shortest nonzero common relation. A [weighted construction](WEIGHTED.md) handles all ranks simultaneously under a condition on short common vectors. It includes arbitrary pairs of forms with bounded successive-minimum ratios. The density corollary in that note uses an external equidistribution theorem and is presented as a paper argument.
+
+## True limit points
+
+For an arbitrary integer polynomial in $k$ variables, let $M_j$ denote the nonzero specializations' logarithmic measures at ranks at least $j$. Write $D$ for the set of accumulation points. Then
+
+$$
+ D^j(M_0)\subseteq M_{j+1}\quad(j\ge1),\qquad D^k(M_0)=\varnothing\quad(k\ge1).
+$$
+
+This is sharp. For each $k\ge2$ our separating construction gives equality in every inclusion and a well ordered set of measures. Its $(k-1)$-st derived set consists of the original measure alone. For the three-variable construction the exact rank of an individual substitution determines which derived sets contain its value.
+
+[The proof and the general rank-one test](LIMITS.md) address Smyth's Question 1. They include uniform approximation for two arbitrary matrices, an independent proof of the Boyd–Lawton limit in this setting, and explicit treatment of identically zero restrictions. The main statements are [genuine_upper](Smyth/Limits/Proper.lean), [true_iff, sharp and three_pointwise](Smyth/Limits/Question.lean).
+
+## Earlier constructions
+
 **A smaller witness in two variables.** The polynomial
 
 $$

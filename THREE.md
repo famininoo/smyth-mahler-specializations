@@ -97,9 +97,9 @@ Equality of measures implies equality of the fractional parts of the rates at ev
 ## Uniform constants and formal dependencies
 
 An explicit sufficient choice is available in [Construction](Smyth/Spectral/Construction.lean). Take $W\ge2$ as above, and put
-$
+$$
  J = 4T\,2^k W^2 + 16k^2 + TK\,2^k((k+1)W)^2.
-$
+$$
 It suffices that $N\ge 2W$ and $N>2^K(2J)$, with $p_*\mid N$. In [MainBound](Smyth/Spectral/MainBound.lean) and [Secondary](Smyth/Spectral/Secondary.lean) the two tail bounds after multiplication by $N^{2Qn}$ are at most the $n$-th powers of the first and second summands respectively. [Sizes](Smyth/Spectral/Sizes.lean) bounds the sum of the short-term absolute masses before division by powers of $N$ by the $n$-th power of the third summand. Both estimates are bounded by $J^n$. The exact truncation argument is formalized in [Cut](Smyth/Spectral/Cut.lean), the scale selection in [Window](Smyth/Spectral/Window.lean), and the moment argument in [Decode](Smyth/Spectral/Decode.lean).
 
 The proof of assertion 4 is the same argument with $S$ defined using the symmetric difference throughout. Every lower-degree term is identical for both substitutions and cancels before the estimates. This uses only the assumed cardinality bound, in place of [packing modulo 5](Smyth/Spectral/Packing.lean).
