@@ -1,6 +1,9 @@
 import Smyth.Limits.Question
 import Smyth.Quantitative.Result
 import Smyth.Weighted.Uniform
+import Smyth.Charts.Result
+import Smyth.Levels.Result
+import Smyth.Length.Top
 import Smyth.Two
 import Smyth.Canonical
 import Smyth.Saturation
@@ -62,6 +65,13 @@ import Smyth.Saturation
 #check Smyth.Spec.scaled_bound
 #check Smyth.Spec.Family.shape_shared
 #check Smyth.Spec.Family.joint_span
+#check Smyth.Spec.Chart.in_chart
+#check Smyth.Spec.Chart.fixed_pivots
+#check Smyth.Spec.Chart.chart_same
+#check Smyth.Spec.Chart.simultaneous_frame
+#check Smyth.Spec.Chart.finite_family
+#check Smyth.Spec.Chart.card
+#check Smyth.Spec.Chart.joint
 #check Smyth.Limits.small
 #check Smyth.Limits.Cut.log_integrable
 #check Smyth.Limits.two_matrix
@@ -76,6 +86,22 @@ import Smyth.Saturation
 #check Smyth.Limits.true_limits
 #check Smyth.Limits.exact_height
 #check Smyth.Limits.values_well_ordered
+#check Smyth.Spec.Levels.kernel_readings
+#check Smyth.Spec.Levels.short_family
+#check Smyth.Spec.Levels.rank_readings
+#check Smyth.Spec.Levels.through
+#check Smyth.Spec.Levels.next_stage
+#check Smyth.Spec.Levels.disjoint_or_same
+#check Smyth.Spec.Levels.prefix_unique
+#check Smyth.Length.linear_height
+#check Smyth.Length.rich_depth
+#check Smyth.Length.top_limit
+#check Smyth.Length.form_mass
+#check Smyth.Length.finite_union
+#check Smyth.Length.budget_closed
+#check Smyth.Length.budget_lower
+#check Smyth.Length.budget_upper
+#check Smyth.Length.uppermost
 #print axioms Smyth.Spec.three
 #print axioms Smyth.Spec.smyth_question_2_of_three
 #print axioms Smyth.Spec.universal
@@ -105,6 +131,13 @@ import Smyth.Saturation
 #print axioms Smyth.Spec.scaled_bound
 #print axioms Smyth.Spec.Family.shape_shared
 #print axioms Smyth.Spec.Family.joint_span
+#print axioms Smyth.Spec.Chart.in_chart
+#print axioms Smyth.Spec.Chart.fixed_pivots
+#print axioms Smyth.Spec.Chart.chart_same
+#print axioms Smyth.Spec.Chart.simultaneous_frame
+#print axioms Smyth.Spec.Chart.finite_family
+#print axioms Smyth.Spec.Chart.card
+#print axioms Smyth.Spec.Chart.joint
 #print axioms Smyth.Limits.small
 #print axioms Smyth.Limits.Cut.log_integrable
 #print axioms Smyth.Limits.two_matrix
@@ -119,3 +152,19 @@ import Smyth.Saturation
 #print axioms Smyth.Limits.true_limits
 #print axioms Smyth.Limits.exact_height
 #print axioms Smyth.Limits.values_well_ordered
+#print axioms Smyth.Spec.Levels.kernel_readings
+#print axioms Smyth.Spec.Levels.short_family
+#print axioms Smyth.Spec.Levels.rank_readings
+#print axioms Smyth.Spec.Levels.through
+#print axioms Smyth.Spec.Levels.next_stage
+#print axioms Smyth.Spec.Levels.disjoint_or_same
+#print axioms Smyth.Spec.Levels.prefix_unique
+#print axioms Smyth.Length.linear_height
+#print axioms Smyth.Length.rich_depth
+#print axioms Smyth.Length.top_limit
+#print axioms Smyth.Length.form_mass
+#print axioms Smyth.Length.finite_union
+#print axioms Smyth.Length.budget_closed
+#print axioms Smyth.Length.budget_lower
+#print axioms Smyth.Length.budget_upper
+#print axioms Smyth.Length.uppermost

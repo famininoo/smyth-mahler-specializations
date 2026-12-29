@@ -14,6 +14,10 @@ The proof uses a logarithmic Fourier expansion, a finite set of integer scales w
 
 **Further results for Question 2.** With a polynomial chosen for each fixed bound $R$, there is [exponential separation](QUANTITATIVE.md) whenever the shortest distinguishing relation is at most $R$ times the shortest nonzero common relation. A [weighted construction](WEIGHTED.md) handles all ranks simultaneously under a condition on short common vectors. It includes arbitrary pairs of forms with bounded successive-minimum ratios. The density corollary in that note uses an external equidistribution theorem and is presented as a paper argument.
 
+**All ranks with $k-1$ measurements.** For $k\ge2$ one list of $k-1$ full-dimensional integer polynomials recovers the complete integer relation lattice for every substitution. Its first $m$ measurements recover exactly the relations supported on at most $m+1$ columns. They separate any two saturated Hermite forms if the smaller rank is at most $m$. See [the proof](LEVELS.md) and the [Lean statements](Smyth/Levels/Result.lean).
+
+One polynomial also suffices when the pivot columns are fixed, without any bounds on exponents. The [chart method](CHARTS.md) proves this directly and gives a separate longer list for all ranks. The original question asks for a single polynomial.
+
 ## True limit points
 
 For an arbitrary integer polynomial in $k$ variables, let $M_j$ denote the nonzero specializations' logarithmic measures at ranks at least $j$. Write $D$ for the set of accumulation points. Then
@@ -25,6 +29,8 @@ $$
 This is sharp. For each $k\ge2$ our separating construction gives equality in every inclusion and a well ordered set of measures. Its $(k-1)$-st derived set consists of the original measure alone. For the three-variable construction the exact rank of an individual substitution determines which derived sets contain its value.
 
 [The proof and the general rank-one test](LIMITS.md) address Smyth's Question 1. They include uniform approximation for two arbitrary matrices, an independent proof of the Boyd–Lawton limit in this setting, and explicit treatment of identically zero restrictions. The main statements are [genuine_upper](Smyth/Limits/Proper.lean), [true_iff, sharp and three_pointwise](Smyth/Limits/Question.lean).
+
+For a small explicit example take $P=k-X_1-\cdots-X_k$, which vanishes at the identity. Its $(k-1)$-st derived set is exactly $\{\log k\}$, for every $k\ge2$. We also give [linear bounds in the coefficient length](LENGTH.md) for the sets admitting any number of variables.
 
 ## Earlier constructions
 

@@ -5,77 +5,100 @@ Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
 The Mathlib cache and dependencies were already present locally.
 The package was built by Lake. The following are its axiom checks.
 
-info: Smyth.lean:9:0: 'Smyth.smyth_question_2_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:10:0: 'Smyth.all_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:11:0: 'Smyth.witness_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:12:0: 'Smyth.tri_measure_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:13:0: 'Smyth.line_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:14:0: 'Smyth.rows_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:15:0: 'Smyth.standard_rows' depends on axioms: [propext, Quot.sound]
-info: Smyth.lean:17:0: 'Smyth.Many.ranks_zero_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:18:0: 'Smyth.Many.normalRow_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:19:0: 'Smyth.Many.primitive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:20:0: 'Smyth.Many.rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:21:0: 'Smyth.Many.read_all' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:22:0: 'Smyth.Many.row_value' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:23:0: 'Smyth.Many.product_width' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:24:0: 'Smyth.Many.torus_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:27:0: 'Smyth.Many.all_two_coordinate_images' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:28:0: 'Smyth.Many.all_binary_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:29:0: 'Smyth.Many.all_disjoint_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:30:0: 'Smyth.Many.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:31:0: 'Smyth.Many.hermite' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:32:0: 'Smyth.Many.fullRowRank' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:33:0: 'Smyth.Many.example_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:34:0: 'Smyth.Many.output_product' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:79:0: 'Smyth.Spec.three' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:80:0: 'Smyth.Spec.smyth_question_2_of_three' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:81:0: 'Smyth.Spec.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:82:0: 'Smyth.Spec.four_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:83:0: 'Smyth.Spec.Data.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:84:0: 'Smyth.Spec.Data.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:85:0: 'Smyth.Spec.Data.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:86:0: 'Smyth.Spec.Data.decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:87:0: 'Smyth.Spec.Data.low' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:88:0: 'Smyth.Spec.Data.thin' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:89:0: 'Smyth.Many.SHNF.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:90:0: 'Smyth.Many.auxiliary_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:91:0: 'Smyth.Many.Local.measure_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:92:0: 'Smyth.Many.auxiliary_full' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:93:0: 'Smyth.Spec.quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:94:0: 'Smyth.Spec.bounded_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:95:0: 'Smyth.Spec.separation_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:96:0: 'Smyth.Spec.shared_card' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:97:0: 'Smyth.Spec.principal_full' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:98:0: 'Smyth.Spec.Family.bounded_shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:99:0: 'Smyth.Spec.Family.all_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:100:0: 'Smyth.Spec.Family.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:101:0: 'Smyth.Spec.Family.coordinate_sections' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:102:0: 'Smyth.Spec.Family.allow_span' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:103:0: 'Smyth.Spec.Family.no_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:104:0: 'Smyth.Spec.Family.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:105:0: 'Smyth.Spec.scaled_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:106:0: 'Smyth.Spec.Family.shape_shared' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:107:0: 'Smyth.Spec.Family.joint_span' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:108:0: 'Smyth.Limits.small' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:109:0: 'Smyth.Limits.Cut.log_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:110:0: 'Smyth.Limits.two_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:111:0: 'Smyth.Limits.uniform_length' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:112:0: 'Smyth.Limits.lawton' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:113:0: 'Smyth.Limits.genuine_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:114:0: 'Smyth.Limits.genuine_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:115:0: 'Smyth.Limits.genuine_height' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:116:0: 'Smyth.Limits.true_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:117:0: 'Smyth.Limits.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:118:0: 'Smyth.Limits.three_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:119:0: 'Smyth.Limits.true_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:120:0: 'Smyth.Limits.exact_height' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Smyth.lean:121:0: 'Smyth.Limits.values_well_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:12:0: 'Smyth.smyth_question_2_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:13:0: 'Smyth.all_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:14:0: 'Smyth.witness_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:15:0: 'Smyth.tri_measure_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:16:0: 'Smyth.line_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:17:0: 'Smyth.rows_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:18:0: 'Smyth.standard_rows' depends on axioms: [propext, Quot.sound]
+info: Smyth.lean:20:0: 'Smyth.Many.ranks_zero_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:21:0: 'Smyth.Many.normalRow_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:22:0: 'Smyth.Many.primitive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:23:0: 'Smyth.Many.rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:24:0: 'Smyth.Many.read_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:25:0: 'Smyth.Many.row_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:26:0: 'Smyth.Many.product_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:27:0: 'Smyth.Many.torus_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:30:0: 'Smyth.Many.all_two_coordinate_images' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:31:0: 'Smyth.Many.all_binary_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:32:0: 'Smyth.Many.all_disjoint_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:33:0: 'Smyth.Many.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:34:0: 'Smyth.Many.hermite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:35:0: 'Smyth.Many.fullRowRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:36:0: 'Smyth.Many.example_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:37:0: 'Smyth.Many.output_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:105:0: 'Smyth.Spec.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:106:0: 'Smyth.Spec.smyth_question_2_of_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:107:0: 'Smyth.Spec.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:108:0: 'Smyth.Spec.four_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:109:0: 'Smyth.Spec.Data.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:110:0: 'Smyth.Spec.Data.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:111:0: 'Smyth.Spec.Data.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:112:0: 'Smyth.Spec.Data.decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:113:0: 'Smyth.Spec.Data.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:114:0: 'Smyth.Spec.Data.thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:115:0: 'Smyth.Many.SHNF.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:116:0: 'Smyth.Many.auxiliary_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:117:0: 'Smyth.Many.Local.measure_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:118:0: 'Smyth.Many.auxiliary_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:119:0: 'Smyth.Spec.quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:120:0: 'Smyth.Spec.bounded_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:121:0: 'Smyth.Spec.separation_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:122:0: 'Smyth.Spec.shared_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:123:0: 'Smyth.Spec.principal_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:124:0: 'Smyth.Spec.Family.bounded_shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:125:0: 'Smyth.Spec.Family.all_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:126:0: 'Smyth.Spec.Family.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:127:0: 'Smyth.Spec.Family.coordinate_sections' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:128:0: 'Smyth.Spec.Family.allow_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:129:0: 'Smyth.Spec.Family.no_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:130:0: 'Smyth.Spec.Family.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:131:0: 'Smyth.Spec.scaled_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:132:0: 'Smyth.Spec.Family.shape_shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:133:0: 'Smyth.Spec.Family.joint_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:134:0: 'Smyth.Spec.Chart.in_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:135:0: 'Smyth.Spec.Chart.fixed_pivots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:136:0: 'Smyth.Spec.Chart.chart_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:137:0: 'Smyth.Spec.Chart.simultaneous_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:138:0: 'Smyth.Spec.Chart.finite_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:139:0: 'Smyth.Spec.Chart.card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:140:0: 'Smyth.Spec.Chart.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:141:0: 'Smyth.Limits.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:142:0: 'Smyth.Limits.Cut.log_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:143:0: 'Smyth.Limits.two_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:144:0: 'Smyth.Limits.uniform_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:145:0: 'Smyth.Limits.lawton' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:146:0: 'Smyth.Limits.genuine_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:147:0: 'Smyth.Limits.genuine_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:148:0: 'Smyth.Limits.genuine_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:149:0: 'Smyth.Limits.true_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:150:0: 'Smyth.Limits.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:151:0: 'Smyth.Limits.three_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:152:0: 'Smyth.Limits.true_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:153:0: 'Smyth.Limits.exact_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:154:0: 'Smyth.Limits.values_well_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:155:0: 'Smyth.Spec.Levels.kernel_readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:156:0: 'Smyth.Spec.Levels.short_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:157:0: 'Smyth.Spec.Levels.rank_readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:158:0: 'Smyth.Spec.Levels.through' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:159:0: 'Smyth.Spec.Levels.next_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:160:0: 'Smyth.Spec.Levels.disjoint_or_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:161:0: 'Smyth.Spec.Levels.prefix_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:162:0: 'Smyth.Length.linear_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:163:0: 'Smyth.Length.rich_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:164:0: 'Smyth.Length.top_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:165:0: 'Smyth.Length.form_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:166:0: 'Smyth.Length.finite_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:167:0: 'Smyth.Length.budget_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:168:0: 'Smyth.Length.budget_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:169:0: 'Smyth.Length.budget_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Smyth.lean:170:0: 'Smyth.Length.uppermost' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 Direct replay using Verify.lean with the targets in theorems.txt
 
-Imported Smyth, 66 targets
-Reachable declarations 58798, including 1188 in Smyth
+Imported Smyth, 89 targets
+Reachable declarations 59715, including 1482 in Smyth
 Reachable axioms [Quot.sound, Classical.choice, propext]
 PASS Smyth.smyth_question_2_of_two
 PASS Smyth.all_forms
@@ -129,6 +152,13 @@ PASS Smyth.Spec.Family.gap
 PASS Smyth.Spec.scaled_bound
 PASS Smyth.Spec.Family.shape_shared
 PASS Smyth.Spec.Family.joint_span
+PASS Smyth.Spec.Chart.in_chart
+PASS Smyth.Spec.Chart.fixed_pivots
+PASS Smyth.Spec.Chart.chart_same
+PASS Smyth.Spec.Chart.simultaneous_frame
+PASS Smyth.Spec.Chart.finite_family
+PASS Smyth.Spec.Chart.card
+PASS Smyth.Spec.Chart.joint
 PASS Smyth.Limits.small
 PASS Smyth.Limits.Cut.log_integrable
 PASS Smyth.Limits.two_matrix
@@ -143,6 +173,22 @@ PASS Smyth.Limits.three_pointwise
 PASS Smyth.Limits.true_limits
 PASS Smyth.Limits.exact_height
 PASS Smyth.Limits.values_well_ordered
+PASS Smyth.Spec.Levels.kernel_readings
+PASS Smyth.Spec.Levels.short_family
+PASS Smyth.Spec.Levels.rank_readings
+PASS Smyth.Spec.Levels.through
+PASS Smyth.Spec.Levels.next_stage
+PASS Smyth.Spec.Levels.disjoint_or_same
+PASS Smyth.Spec.Levels.prefix_unique
+PASS Smyth.Length.linear_height
+PASS Smyth.Length.rich_depth
+PASS Smyth.Length.top_limit
+PASS Smyth.Length.form_mass
+PASS Smyth.Length.finite_union
+PASS Smyth.Length.budget_closed
+PASS Smyth.Length.budget_lower
+PASS Smyth.Length.budget_upper
+PASS Smyth.Length.uppermost
 All selected proofs replayed in the fresh Lean kernel.
 
 SHA-256 digests of Lean sources
@@ -150,9 +196,31 @@ SHA-256 digests of Lean sources
 efb619554d173d0b1f6e404edc4d615a19705835d93d4b41f85856bc1d7a2316  Smyth/Arbitrary.lean
 1fdb67429c771bb47f0a016393b22f9c891e02362c9269e75afd00c810d45005  Smyth/Binary.lean
 b4631cf9cdf390d879f2f540159e3c36aa07e350301959a9358567c092b70ec1  Smyth/Canonical.lean
+6fd05d71a94b11f5b5be3d123ebb59e8fc78a1181dea02d6e3cc958cbbd3448e  Smyth/Charts/Finite.lean
+0371c4888beddf0d9ad967ae5f628aad42afad0983f41cf82c407d778d698bd8  Smyth/Charts/Height.lean
+50daeab8fee34762de91bf2e6e0ca39010bc63acce65add9dbcc181a8bb91dc6  Smyth/Charts/Linear.lean
+95ef22a535cb300d371dfa8b775df7062f3693967d52ea34d3c6a110c4ab1970  Smyth/Charts/Multiple.lean
+73d6f1589159b06037bf188f88f59cca8bd4881a6fb6db5dc45d18184c3eba85  Smyth/Charts/Product.lean
+fadbf6f67b7b5b0697feb3c451d1ae34a1873ca9bf358971162da0ef687f9363  Smyth/Charts/Result.lean
+2004c3f987e84c724ab2500b180cd7423669a014c37e9181f24f71431545415c  Smyth/Charts/Separation.lean
+79c084bef5ce5b446b0254aabcb7a3b9886f7215906b5e125c2b89ddfb50e91d  Smyth/Charts/Sweep.lean
 249200607c03db45283d03b49ee3fad7779b8d92ed3a60e1394d69e59cae45bc  Smyth/Disjoint.lean
 d7ffc95ac84396487cb0c6e7911bf931e3cfa453c7b05f415cc7e1308c9c6609  Smyth/Encode.lean
 9bfb75165ffb1da4a67d4d441620346ad9740b46c7f6023ec17c15ed9869b57d  Smyth/Equation.lean
+f5ccbe70333be77d6d8c84976c14150894f704bb85012e29f720aa68c087e3ea  Smyth/Length/Chain.lean
+d7bfb0c77895c7917f677673b60e511d78f6e018a01fe6d2453ed2df2bcd1590  Smyth/Length/Family.lean
+488fa710580e472d3b32962ae3e0b1000a161c550afb52f5c3e71269ae8581cb  Smyth/Length/Height.lean
+b6ec527e98fa6d2c0dc9976101276cdcc96e2e1525796ff9cfd1aa823b1fffe1  Smyth/Length/Linear.lean
+1716c79becddccd244401f274ce85c245339dfed4ecabd8c3067afa4614ed68c  Smyth/Length/Positive.lean
+0c84d71ccf1dc797ba6cf4088f7a763fe5b9ce09e6285f36d70fd45143958180  Smyth/Length/Radial.lean
+4c94cde47574e0c7082d817e8c5806ec4561dc50544516cb5870f747fd9d01dd  Smyth/Length/Series.lean
+1b9c140ae1dd4d510443641559bd49d9e7308a74996b21a65790ec4768d9d271  Smyth/Length/Top.lean
+94c1db0ca8c8ed97270e5440db399f336cf7e43d333902845d5d3e44f13d17fc  Smyth/Levels/Lower.lean
+89f93eb82b43c2621ace8a3a72490cd7e103e4e8e6c142c58c8e2829321576a9  Smyth/Levels/Project.lean
+81081e8ef6a7be80786476a3ab15f898b50772c13cffe6a8d7c4cb3c1c1b4bb3  Smyth/Levels/Rank.lean
+72a3719d3b76bfb164fc974731e5d0366da0b33ae88d7b3f4b2d17074d56e08a  Smyth/Levels/Result.lean
+8eabdc7b89754ed943c023a1ca251be364c796eb0299d08daa5ec4f119e632b4  Smyth/Levels/Sequence.lean
+4803f0d90942cab10a22656816434d5bdd24485727247bb4da3db0b5b1ea5d7c  Smyth/Levels/Step.lean
 4e801c633e0e3b10e66cc644f03f105c6b2b51891c6cdf864b5dd34abda85e9b  Smyth/Limits/Approximate.lean
 314069d1e80a4dcea0f6a92707eabbcfe612c515f7c44a122c590fc75bcfc8aa  Smyth/Limits/Compact.lean
 4368229aff2bce073efe0dc6fa0c67908dbc7ec70294f197ee88d7e9f0fb4a6f  Smyth/Limits/Compression.lean
@@ -235,5 +303,5 @@ c970632ef744f02247b199933cd160c8ae86734064f6a301188d6c86c116e90b  Smyth/Weighted
 8c44a13a8a0f5a1aa8cc2d2e31ccd34e5c6124a90ed0189c6770f55d70de2592  Smyth/Weighted/Uniform.lean
 c654893ec3f5d04ca30e63e975fa856a7e43c1805ca15eec37e0310c2dd24133  Smyth/Weights.lean
 a10b58d2eeb86fecfaddc79fce261791baa3cc30c0f17186d858f09adc7a0ed5  Smyth/Winding.lean
-49b8b9e90f6adfd6d05c7b35987793dd26b416fec92e17f7613a2f9569fd89c0  Smyth.lean
+bd886c7d99049020511a351aaddcbb583fca3f0214df1e1cbee9d9509e488bed  Smyth.lean
 80dd49531ad59015e938ca5fc823322454920ca5b10adfac170781557ade759a  Verify.lean
