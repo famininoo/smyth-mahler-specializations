@@ -1,3 +1,4 @@
+import Smyth.Spectral.Ranks
 import Smyth.Two
 import Smyth.Canonical
 import Smyth.Saturation
@@ -29,3 +30,32 @@ import Smyth.Saturation
 #print axioms Smyth.Many.fullRowRank
 #print axioms Smyth.Many.example_collision
 #print axioms Smyth.Many.output_product
+
+#check Smyth.Spec.three
+#check Smyth.Spec.smyth_question_2_of_three
+#check Smyth.Spec.universal
+#check Smyth.Spec.four_ranks
+#check Smyth.Spec.Data.edges
+#check Smyth.Spec.Data.sparse
+#check Smyth.Spec.Data.disjoint
+#check Smyth.Spec.Data.decreasing
+#check Smyth.Spec.Data.low
+#check Smyth.Spec.Data.thin
+#check Smyth.Many.SHNF.unique
+#check Smyth.Many.auxiliary_exists
+#check Smyth.Many.Local.measure_unit
+#check Smyth.Many.auxiliary_full
+#print axioms Smyth.Spec.three
+#print axioms Smyth.Spec.smyth_question_2_of_three
+#print axioms Smyth.Spec.universal
+#print axioms Smyth.Spec.four_ranks
+#print axioms Smyth.Spec.Data.edges
+#print axioms Smyth.Spec.Data.sparse
+#print axioms Smyth.Spec.Data.disjoint
+#print axioms Smyth.Spec.Data.decreasing
+#print axioms Smyth.Spec.Data.low
+#print axioms Smyth.Spec.Data.thin
+#print axioms Smyth.Many.SHNF.unique
+#print axioms Smyth.Many.auxiliary_exists
+#print axioms Smyth.Many.Local.measure_unit
+#print axioms Smyth.Many.auxiliary_full

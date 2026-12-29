@@ -1,8 +1,18 @@
 # Distinct Mahler measures under monomial specialization
 
-This repository proves the **two-variable case of Question 2 in §9** of Chris Smyth, [*Closed sets of Mahler measures*](https://doi.org/10.1090/proc/13951) ([accepted manuscript, p. 12](https://webhomes.maths.ed.ac.uk/~chris/papers/Smyth_accepted230118.pdf#page=12), [arXiv](https://arxiv.org/abs/1606.04338)).
+This repository proves the **two- and three-variable cases of Question 2 in §9** of Chris Smyth, [*Closed sets of Mahler measures*](https://doi.org/10.1090/proc/13951) ([accepted manuscript, p. 12](https://webhomes.maths.ed.ac.uk/~chris/papers/Smyth_accepted230118.pdf#page=12), [arXiv](https://arxiv.org/abs/1606.04338)).
 
-The polynomial
+**Three variables.** A full-dimensional integer polynomial separates every full-row-rank saturated Hermite form with three columns. In fact it gives equal logarithmic measures for arbitrary integer matrices exactly when the integer relation kernels of the columns coincide. See [the construction](THREE.md) and [the two main Lean statements](Smyth/Spectral/Result.lean).
+
+**Any number of variables.** The same method provides one polynomial for each $k$ with the comparison laws below. [The rank theorem](Smyth/Spectral/Ranks.lean) uses the real-span definition of saturation in [Smyth's paper](https://arxiv.org/pdf/1606.04338#page=3).
+
+* A strict inclusion of relation kernels gives a strict inequality in the reverse direction.
+* Distinct kernels with trivial intersection give distinct measures. A more general test only needs a bound on the number of short vectors in the symmetric difference.
+* An equality of measures identifies two saturated Hermite forms whenever both have rank at most one, or at least one has rank at least $k-1$.
+
+The proof uses a logarithmic Fourier expansion, a finite set of integer scales with separated ratios, and a Vandermonde matrix. [An auxiliary factor](Smyth/Local/Auxiliary.lean) preserves the one-row test even after multiplication by an arbitrary integer polynomial that never vanishes on the torus.
+
+**A smaller witness in two variables.** The polynomial
 
 $$
 F(X,Y)=(4-X-2Y)(8Y-XY-2)
@@ -10,11 +20,11 @@ $$
 
 has a two-dimensional exponent polytope. The logarithmic Mahler measures of **all** its specializations by full-row-rank saturated Hermite normal forms with two columns are pairwise distinct. This includes the empty matrix, both axes, every primitive direction with either relative sign, and the identity. There is no bound on the exponents.
 
-**Arbitrary dimension.** A second construction settles the rank-zero and rank-one part for every $k$. One full-dimensional integer polynomial separates the empty specialization and all primitive, positively oriented integer rows. See [the construction and proof](PRIMITIVE-ROWS.md) and [the Lean theorem](Smyth/Canonical.lean).
+**Earlier pairwise construction.** A separate construction settles the rank-zero and rank-one part for every $k$. One full-dimensional integer polynomial separates the empty specialization and all primitive, positively oriented integer rows. See [the construction and proof](PRIMITIVE-ROWS.md) and [the Lean theorem](Smyth/Canonical.lean).
 
 **Arbitrary matrices.** For the second polynomial, equality of two measures is equivalent to agreement of all integer relations between pairs of columns. This proves injectivity on saturated forms with disjoint row supports in every rank. An explicit collision shows the limit of this construction. See [the exact criterion](PAIR-RELATIONS.md), [the Lean statement](Smyth/Equation.lean) and [the injectivity theorem](Smyth/Disjoint.lean).
 
-Smyth asks for all ranks for every $k\ge2$. The full question for $k\ge3$ remains open in this work. No priority claim is made.
+Smyth asks for all ranks for every $k\ge2$. The full question for $k\ge4$ remains open in this work. No priority claim is made.
 
 ## Why the direction is recoverable
 
@@ -44,9 +54,9 @@ Lean 4.33.1 and the Mathlib revision [0df444a360ea](https://github.com/leanprove
 ```sh
 lake exe cache get
 lake build Smyth
-lake env lean --run Verify.lean Smyth Smyth.smyth_question_2_of_two Smyth.all_forms Smyth.witness_dimension Smyth.tri_measure_unit Smyth.line_rate Smyth.rows_standard Smyth.standard_rows Smyth.Many.ranks_zero_one Smyth.Many.normalRow_iff Smyth.Many.primitive_iff Smyth.Many.rank_one Smyth.Many.read_all Smyth.Many.row_value Smyth.Many.product_width Smyth.Many.torus_ne Smyth.Many.all_two_coordinate_images Smyth.Many.all_binary_relations Smyth.Many.all_disjoint_forms Smyth.Many.saturated Smyth.Many.hermite Smyth.Many.fullRowRank Smyth.Many.example_collision Smyth.Many.output_product
+lake env lean --run Verify.lean Smyth $(cat theorems.txt)
 ```
 
-The last command runs a standalone [checker](Verify.lean). It reads the proof dependencies, refuses any unexpected axiom, partial declaration or unsafe declaration, and replays the selected constants using Lean's kernel in a fresh environment. It also compares the types and proof terms of the twenty-three targets. See [verification output](verification.txt). The three permitted logical axioms are `propext`, `Classical.choice` and `Quot.sound`.
+The last command runs a standalone [checker](Verify.lean). It reads the proof dependencies, refuses any unexpected axiom, partial declaration or unsafe declaration, and replays the selected constants using Lean's kernel in a fresh environment. It also compares the types and proof terms of all the targets in [the list](theorems.txt). See [verification output](verification.txt). The three permitted logical axioms are `propext`, `Classical.choice` and `Quot.sound`.
 
 The proof uses Lean and Mathlib only. This is an AI-assisted research artifact developed with OpenAI Codex. Kernel checking establishes the displayed Lean theorems. The identification of these statements with the question in Smyth's paper can be checked against the definitions and the proof note.
